@@ -1,5 +1,13 @@
 # @backstage-community/plugin-rbac
 
+## 1.53.2
+
+### Patch Changes
+
+- 6d964f2: Migrated MUI-v4 references to MUI-v5
+
+  Adds New Frontend System dev entrypoints and removes workspace example apps in favor of the plugin `dev/` pattern. Dev backend wiring lives in `plugins/rbac-backend/dev/` (same approach as linguist, feedback, and other FE+BE plugins).
+
 ## 1.53.1
 
 ### Patch Changes
