@@ -22,7 +22,12 @@
 
 import { isCodeCoverageAvailable } from './components/Router';
 
-export { codeCoveragePlugin, EntityCodeCoverageContent } from './plugin';
+export {
+  codeCoveragePlugin,
+  EntityCodeCoverageContent,
+  EntityCodeCoverageCard,
+} from './plugin';
+export type { CoverageCardProps } from './components/CoverageCard';
 export { isCodeCoverageAvailable };
 
 /**
